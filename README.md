@@ -1,16 +1,41 @@
-# React + Vite
+🎬 Movie App Project – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Project Description
+   This is a simple movie application built using React. It allows users to see popular movies, check movie details, filter movies by genre, and add movies to a watchlist.
+   I created this project mainly to understand how React works in real applications, especially API usage, navigation, and hooks.
 
-Currently, two official plugins are available:
+🛠️ Technologies Used
+  ⚛️React JS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+  🔀React Router DOM
 
-## React Compiler
+  🌐TMDB Movie API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  🧠JavaScript (ES6+)
 
-## Expanding the ESLint configuration
+  🎨HTML & Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+  ⭐React Icons
+
+🔀Navigation
+  React Router is used to move between different pages without reloading the app.
+
+Pages included:
+  🏠Home – shows the movie list
+
+  ❤️Watchlist – shows saved movies
+
+📈 What I Learned
+ While working on this project, I learned:
+
+  🧱How to structure a real React project
+
+  🔄How to fetch and display data from an API
+
+  🛣️How page navigation works in React
+
+  🪝How to use React hooks for state and effects
+
+  🐞How to find and fix common React errors
+
+  🌐 Live Demo: https://movieapp-gold-ten.vercel.app/
